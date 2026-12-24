@@ -1,0 +1,390 @@
+@import "tailwindcss";
+
+@theme {
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+/* =========================================================
+   THEME 1 — ROLAND DARK (Original, preserved identically)
+   ========================================================= */
+:root,
+[data-theme="roland"] {
+  --c-chassis: #121216;
+  --c-header: #17171C;
+  --c-panel: #19191E;
+  --c-surface: #202028;
+  --c-surface-alt: #1D1D24;
+  --c-surface-track: #15151A;
+  --c-surface-hover: #25252E;
+  --c-surface-disabled: #17171C;
+  --c-pad-idle: #1C1C23;
+
+  --c-well: #0B0C0E;
+  --c-well-border: #2A2A33;
+  --c-well-fg: #DDD9CE;
+  --c-well-muted: #8E8C84;
+  --c-well-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.65);
+
+  --c-line: #2F2F38;
+  --c-line-subtle: #262630;
+  --c-line-mid: #383844;
+  --c-line-strong: #444450;
+
+  --c-fg: #DDD9CE;
+  --c-fg-bright: #EAE5D7;
+  --c-fg-soft: #B8B4A9;
+  --c-muted: #8E8C84;
+  --c-dim: #5C5B57;
+
+  --c-accent: #E85D26;
+  --c-accent-hover: #F07340;
+  --c-accent-fg: #121216;
+  --c-accent-surface: #28201C;
+  --c-accent-soft: #6E452C;
+
+  --c-amber: #D99B26;
+  --c-amber-surface: #241E15;
+  --c-amber-border: #8A6420;
+  --c-amber-fg: #D9B675;
+
+  --c-red: #D64040;
+  --c-red-surface: #281A1A;
+  --c-red-border: #663636;
+  --c-red-fg: #E68A8A;
+
+  --c-green: #58A65C;
+  --c-green-fg: #64C47D;
+  --c-green-surface: #1E221D;
+  --c-green-border: #4A6B4A;
+
+  --c-led-off: #2B2B35;
+  --c-fader-cap: #D8D4C9;
+  --c-fader-cap-border: #121216;
+  --c-fader-cap-line: #17171C;
+  --c-key-white: #1D1D24;
+  --c-key-white-fg: #C8C4BA;
+  --c-key-white-border: #2D2D36;
+  --c-key-black: #0F0F13;
+  --c-key-black-fg: #8E8C84;
+  --c-key-black-border: #0E0E12;
+  --c-select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpolyline points='1,1 5,5 9,1' fill='none' stroke='%23B8B4A9' stroke-width='1.5'/%3E%3C/svg%3E");
+
+  --r-panel: 3px;
+  --r-control: 2px;
+  --r-led: 1px;
+  --f-ui: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --f-data: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --sh-panel: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  --sh-btn: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  --sh-pad-idle: inset 0 1px 0 rgba(255, 255, 255, 0.05), inset 0 -2px 0 rgba(0, 0, 0, 0.35);
+  --sh-pad-held: inset 0 1px 0 rgba(232, 93, 38, 0.22), inset 0 0 18px rgba(232, 93, 38, 0.14);
+  --sh-pad-repeat-hit: inset 0 1px 0 rgba(232, 93, 38, 0.24), inset 0 0 12px rgba(232, 93, 38, 0.16);
+  --sh-led-accent: 0 0 6px rgba(232, 93, 38, 0.6);
+  --sh-led-amber: 0 0 6px rgba(217, 155, 38, 0.55);
+  --sh-led-red: 0 0 6px rgba(214, 64, 64, 0.55);
+  --sh-cap: inset 0 1px 0 rgba(255, 255, 255, 0.55), 0 2px 4px rgba(0, 0, 0, 0.65);
+
+  --c-scroll-track: #121216;
+  --c-scroll-thumb: #363642;
+}
+
+/* =========================================================
+   THEME 2 — STUDIO LIGHT (Braun / Teenage Engineering Field)
+   Anodized aluminum, ceramic white pads, obsidian OLEDs, cobalt LED
+   ========================================================= */
+[data-theme="studio"] {
+  --c-chassis: #E4E2DC;
+  --c-header: #ECEAE4;
+  --c-panel: #F7F6F2;
+  --c-surface: #FFFFFF;
+  --c-surface-alt: #EFEDE7;
+  --c-surface-track: #E7E5DE;
+  --c-surface-hover: #F3F2ED;
+  --c-surface-disabled: #E9E7E1;
+  --c-pad-idle: #FCFBF8;
+
+  /* Dark matte OLED readouts inset into light aluminum chassis */
+  --c-well: #191B20;
+  --c-well-border: #121418;
+  --c-well-fg: #F3F2ED;
+  --c-well-muted: #9FA3AD;
+  --c-well-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.38);
+
+  --c-line: #CECCC4;
+  --c-line-subtle: #DCDAD2;
+  --c-line-mid: #C5C2B8;
+  --c-line-strong: #9E9B91;
+
+  --c-fg: #181A1F;
+  --c-fg-bright: #0E1014;
+  --c-fg-soft: #434650;
+  --c-muted: #60636D;
+  --c-dim: #92959E;
+
+  --c-accent: #0057FF;
+  --c-accent-hover: #216EFF;
+  --c-accent-fg: #FFFFFF;
+  --c-accent-surface: #E7EFFE;
+  --c-accent-soft: #7BA6FF;
+
+  --c-amber: #C47F00;
+  --c-amber-surface: #FBF1D9;
+  --c-amber-border: #D29E2D;
+  --c-amber-fg: #7A5000;
+
+  --c-red: #DC2B2B;
+  --c-red-surface: #FDECEC;
+  --c-red-border: #E09898;
+  --c-red-fg: #A11A1A;
+
+  --c-green: #168A4A;
+  --c-green-fg: #116D3A;
+  --c-green-surface: #E6F4EC;
+  --c-green-border: #7BC49B;
+
+  --c-led-off: #CFCBC1;
+  --c-fader-cap: #1D2026;
+  --c-fader-cap-border: #0F1115;
+  --c-fader-cap-line: #FFFFFF;
+  --c-key-white: #FFFFFF;
+  --c-key-white-fg: #4B4F5A;
+  --c-key-white-border: #D2D0C8;
+  --c-key-black: #1C1F26;
+  --c-key-black-fg: #A3A8B2;
+  --c-key-black-border: #0F1115;
+  --c-select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpolyline points='1,1 5,5 9,1' fill='none' stroke='%23F3F2ED' stroke-width='1.5'/%3E%3C/svg%3E");
+
+  --r-panel: 10px;
+  --r-control: 7px;
+  --r-led: 9999px;
+  --f-ui: "DM Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --f-data: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --sh-panel: 0 1px 2px rgba(24, 26, 31, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  --sh-btn: 0 1px 1px rgba(24, 26, 31, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --sh-pad-idle: 0 2px 0 rgba(24, 26, 31, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  --sh-pad-held: 0 0 0 1px #0057FF, inset 0 1px 3px rgba(0, 87, 255, 0.14);
+  --sh-pad-repeat-hit: 0 0 0 1px #0057FF, inset 0 1px 4px rgba(0, 87, 255, 0.18);
+  --sh-led-accent: 0 0 0 2px rgba(0, 87, 255, 0.22);
+  --sh-led-amber: 0 0 0 2px rgba(196, 127, 0, 0.22);
+  --sh-led-red: 0 0 0 2px rgba(220, 43, 43, 0.22);
+  --sh-cap: 0 3px 6px rgba(24, 26, 31, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+
+  --c-scroll-track: #E4E2DC;
+  --c-scroll-thumb: #B8B5AC;
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: var(--c-chassis);
+    color: var(--c-fg);
+    font-family: var(--f-ui);
+    font-variant-numeric: tabular-nums;
+    overflow: hidden;
+    overscroll-behavior: none;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button,
+  select,
+  input {
+    font-family: inherit;
+    font-variant-numeric: tabular-nums;
+    border-radius: var(--r-control);
+    outline: none;
+  }
+
+  button:focus-visible,
+  select:focus-visible,
+  input:focus-visible {
+    outline: 2px solid var(--c-accent);
+    outline-offset: -1px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--c-scroll-track);
+    border-left: 1px solid var(--c-line-subtle);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--c-scroll-thumb);
+    border-radius: var(--r-control);
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--c-accent);
+  }
+
+  input[type='number']::-webkit-outer-spin-button,
+  input[type='number']::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  input[type='number'] {
+    -moz-appearance: textfield;
+    appearance: textfield;
+  }
+
+  select {
+    appearance: none;
+    -webkit-appearance: none;
+    background-image: var(--c-select-arrow);
+    background-position: calc(100% - 8px) 50%;
+    background-size: 10px 6px;
+    background-repeat: no-repeat;
+    padding-right: 26px;
+  }
+}
+
+/* Shared hardware utility classes driven by active theme tokens */
+.hw-chassis {
+  background-color: var(--c-chassis);
+}
+
+.hw-panel {
+  background-color: var(--c-panel);
+  border: 1px solid var(--c-line);
+  border-radius: var(--r-panel);
+  box-shadow: var(--sh-panel);
+}
+
+.hw-well {
+  background-color: var(--c-well);
+  color: var(--c-well-fg);
+  border: 1px solid var(--c-well-border);
+  border-radius: var(--r-control);
+  box-shadow: var(--sh-well-shadow, var(--c-well-shadow));
+  font-family: var(--f-data);
+}
+
+.hw-btn {
+  background-color: var(--c-surface);
+  color: var(--c-fg);
+  border: 1px solid var(--c-line-mid);
+  border-radius: var(--r-control);
+  box-shadow: var(--sh-btn);
+}
+
+.hw-btn:active:not(:disabled) {
+  background-color: var(--c-accent);
+  color: var(--c-accent-fg);
+  border-color: var(--c-accent);
+  box-shadow: none;
+}
+
+.hw-btn:disabled {
+  color: var(--c-dim);
+  background-color: var(--c-surface-disabled);
+  border-color: var(--c-line-subtle);
+  box-shadow: none;
+}
+
+.hw-btn-active {
+  background-color: var(--c-accent);
+  color: var(--c-accent-fg);
+  border: 1px solid var(--c-accent-hover);
+  border-radius: var(--r-control);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22);
+}
+
+.hw-pad-idle {
+  background-color: var(--c-pad-idle);
+  border: 1px solid var(--c-line);
+  border-radius: var(--r-panel);
+  box-shadow: var(--sh-pad-idle);
+}
+
+.hw-pad-held {
+  background-color: var(--c-accent-surface);
+  border: 1px solid var(--c-accent);
+  border-radius: var(--r-panel);
+  box-shadow: var(--sh-pad-held);
+}
+
+.hw-pad-repeat-wait {
+  background-color: var(--c-amber-surface);
+  border: 1px solid var(--c-amber-border);
+  border-radius: var(--r-panel);
+  box-shadow: inset 0 1px 0 rgba(217, 155, 38, 0.12);
+}
+
+.hw-pad-repeat-hit {
+  background-color: var(--c-accent-surface);
+  border: 1px solid var(--c-accent);
+  border-radius: var(--r-panel);
+  box-shadow: var(--sh-pad-repeat-hit);
+}
+
+.hw-led-off {
+  background-color: var(--c-led-off);
+  border-radius: var(--r-led);
+}
+
+.hw-led-on {
+  background-color: var(--c-accent);
+  border-radius: var(--r-led);
+  box-shadow: var(--sh-led-accent);
+}
+
+.hw-led-amber {
+  background-color: var(--c-amber);
+  border-radius: var(--r-led);
+  box-shadow: var(--sh-led-amber);
+}
+
+.hw-led-red {
+  background-color: var(--c-red);
+  border-radius: var(--r-led);
+  box-shadow: var(--sh-led-red);
+}
+
+.hw-fader-cap {
+  background-color: var(--c-fader-cap);
+  border: 1px solid var(--c-fader-cap-border);
+  border-radius: var(--r-control);
+  box-shadow: var(--sh-cap);
+}
+
+.hw-fader-cap-line {
+  background-color: var(--c-fader-cap-line);
+}
+
+.font-data {
+  font-family: var(--f-data);
+}
+
+.touch-surface {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}

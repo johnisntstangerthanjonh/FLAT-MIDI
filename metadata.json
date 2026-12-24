@@ -1,0 +1,6 @@
+{
+  "name": "FLAT MIDI",
+  "description": "Плоский мультитач MIDI-контроллер (Web MIDI): пэды, клавиатура с глиссандо, XY-пэд, 8 фейдеров и экспорт/импорт пресетов.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
